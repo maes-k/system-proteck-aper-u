@@ -1,4 +1,4 @@
-/* Équipements de présentation : modifier ici les textes, photos et prix facultatifs. */
+/* Équipements de sécurité : modifier ici les textes, photos et prix facultatifs. */
 window.SYSTEM_PROTECK_EQUIPMENT = [
   {
     "id": "cloture-electrique",
@@ -52,15 +52,6 @@ window.SYSTEM_PROTECK_EQUIPMENT = [
     "description": "Solution d’alarme anti-intrusion. Composition et prix à confirmer.",
     "unit": "Stock à confirmer",
     "image": "assets/equipment-alarm.jpg",
-    "position": "center center"
-  },
-  {
-    "id": "kit-solaire",
-    "name": "Kit solaire",
-    "category": "Énergie solaire",
-    "description": "Kit proposé avec panneaux, batterie, onduleur et accessoires solaires. Puissance à définir selon les appareils à alimenter.",
-    "unit": "Garantie indiquée : 2 ans · prix à confirmer",
-    "image": "assets/equipment-solar-kit.jpg",
     "position": "center center"
   }
 ];
