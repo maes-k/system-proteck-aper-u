@@ -1,0 +1,52 @@
+[
+  {
+    "file": "equipment-analog-camera.jpg",
+    "label": "Caméra analogique",
+    "source": "https://www.sysinfo.co.th/hikvision-ds-2ce16d0t-irf-analog-bullet-camera-hd-1080p-day-night-20m-ir-ip66-weatherproof.html",
+    "image_url": "https://www.sysinfo.co.th/media/catalog/product/cache/1/image/9df78eab33525d08d6e5fb8d27136e95/d/s/ds-2ce16d0t-irf_img2.jpg",
+    "usage": "Photographie de produit utilisée comme exemple visuel ; modèle commercial non confirmé."
+  },
+  {
+    "file": "equipment-ip-camera.jpg",
+    "label": "Caméra IP",
+    "source": "https://www.hik-online.hu/hikvision-ds-2cd2046g2-i-c-4mp-acusense-wdr-fix-exir-ip-csokamera-40-m-ir-tavolsaggal-54071",
+    "image_url": "https://kamerapont.cdn.shoprenter.hu/custom/kamerapont/image/cache/w1000h1000wt1/products/md5/f2c13c62182b5531130762331a67824c.jpg.webp?lastmod=1720605899.1681732594",
+    "usage": "Photographie de produit utilisée comme exemple visuel ; modèle commercial non confirmé."
+  },
+  {
+    "file": "equipment-wifi-camera.jpg",
+    "label": "Caméra Wi-Fi",
+    "source": "https://www.redbrain.shop/p/01210002618175",
+    "image_url": "https://m.media-amazon.com/images/I/71yjLxUfOvL.jpg",
+    "usage": "Photographie de produit utilisée comme exemple visuel ; modèle commercial non confirmé."
+  },
+  {
+    "file": "equipment-solar-camera.jpg",
+    "label": "Caméra solaire",
+    "source": "https://www.pollin.de/reolink/",
+    "image_url": "https://www.pollin.de/thumbnail/41/4a/2f/1764374679/581441-1-reolink-ueberwachungskamera-go-series-mit-solarpanel-aussen-weiss_1920x1920.jpg?ts=1764374708",
+    "usage": "Photographie de produit utilisée comme exemple visuel ; modèle commercial non confirmé."
+  },
+  {
+    "file": "equipment-alarm.jpg",
+    "label": "Alarme anti-intrusion",
+    "source": "https://www.leroymerlin.fr/produits/alarme-maison-ajax-starterkit-blanc-kit-4-87978469.html",
+    "image_url": "https://media.adeo.com/mkp/f4e4f84338084842769fc91cd1b3ef18/media.jpg",
+    "usage": "Photographie de produit utilisée comme exemple visuel ; modèle commercial non confirmé."
+  },
+  {
+    "file": "equipment-solar-kit.jpg",
+    "label": "Kit solaire",
+    "source": "https://www.megateksn.com/product-page/kit-solaire-2kw-avec-batterie-9-6kw",
+    "image_url": "https://static.wixstatic.com/media/a1971d_76abe53f7801462fb5cda137fdb836ab~mv2.jpg/v1/fill/w_480,h_602,al_c,q_80/a1971d_76abe53f7801462fb5cda137fdb836ab~mv2.jpg",
+    "usage": "Photographie de produit utilisée comme exemple visuel ; modèle commercial non confirmé."
+  },
+  {
+    "file": "equipment-electric-fence.jpg",
+    "label": "Clôture électrique",
+    "source": "https://fotos.habitissimo.cl/foto/cerco-electrico_322817",
+    "image_url": "https://cl.habcdn.com/photos/project/medium/cerco-electrico-322817.jpg",
+    "credit": "Perimetral Protec / Habitissimo",
+    "usage": "Photographie d’illustration d’une clôture ; ne représente pas un chantier SYSTEM PROTECK."
+  }
+]

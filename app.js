@@ -1,0 +1,2 @@
+const mainNav=document.querySelector('.main-nav'),menuToggle=document.querySelector('#menuToggle');
+if(mainNav&&menuToggle){menuToggle.addEventListener('click',()=>{const open=mainNav.classList.toggle('show');menuToggle.setAttribute('aria-expanded',String(open))});mainNav.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{mainNav.classList.remove('show');menuToggle.setAttribute('aria-expanded','false')}))}

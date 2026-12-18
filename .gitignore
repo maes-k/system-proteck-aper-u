@@ -1,0 +1,11 @@
+# Configuration et secrets locaux
+.env
+.env.*
+!.env.example
+node_modules/
+.git/
+.openai/
+.work/
+*.log
+.DS_Store
+Thumbs.db
